@@ -1,0 +1,26 @@
+# 测试视频与输出（不要提交到 GitHub）
+test/input/*.mp4
+test/input/*.avi
+test/input/*.mov
+test/input/*.mkv
+test/output/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+
+# 模型权重
+models/
+*.pt
+*.onnx
+
+# 系统
+.DS_Store
+Thumbs.db

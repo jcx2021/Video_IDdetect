@@ -1,0 +1,24 @@
+# 主体数量阈值：窗口内至少出现多少个不同主体才视为候选片段
+min_subjects: 10
+
+# 输出片段时长（秒）
+clip_duration_min: 15
+clip_duration_max: 30
+
+# 分析时每秒采样帧数（越高越准、越慢）
+sample_fps: 2.0
+
+# 滑动窗口长度（秒），用于统计窗口内不同主体数
+analysis_window_sec: 5.0
+
+# 候选片段合并：相邻片段间隔小于此值则合并（秒）
+merge_gap_sec: 3.0
+
+# 检测器：mock | yolo
+detector: mock
+
+# YOLO 权重路径（detector=yolo 时使用）
+model_weights: models/best.pt
+
+# 输出目录（默认写到项目 test/output）
+output_dir: test/output
